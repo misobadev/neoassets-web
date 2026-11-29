@@ -861,6 +861,7 @@
 		"avatarUpdated": "アバターを更新しました。",
 		"avatarUploading": "アップロード中...",
 		"donorBoost": "ドナー状態により +{{threads}} スレッドと +{{xp}}% XP が追加されます。",
+		"reviewerBoost": "レビュアーは月額サポーターと同じく +{{threads}} スレッドと +{{xp}}% XP が追加されます。",
 		"earnXP": "承認された投稿で XP を獲得できます。レベルに応じてスレッドが自動的に増えます。",
 		"editAvatar": "アバターを編集",
 		"level": "レベル",

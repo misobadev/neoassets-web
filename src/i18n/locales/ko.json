@@ -861,6 +861,7 @@
 		"avatarUpdated": "아바타가 업데이트되었습니다.",
 		"avatarUploading": "업로드 중...",
 		"donorBoost": "후원자 상태가 +{{threads}} 스레드와 +{{xp}}% XP를 추가합니다.",
+		"reviewerBoost": "리뷰어는 월간 후원자와 동일하게 +{{threads}} 스레드와 +{{xp}}% XP를 받습니다.",
 		"earnXP": "승인된 기여로 XP를 획득하세요. 레벨에 따라 스레드가 자동으로 늘어납니다.",
 		"editAvatar": "아바타 편집",
 		"level": "레벨",
