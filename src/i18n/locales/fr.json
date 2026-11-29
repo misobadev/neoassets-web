@@ -861,6 +861,7 @@
 		"avatarUpdated": "Avatar mis à jour.",
 		"avatarUploading": "Envoi...",
 		"donorBoost": "Votre statut de donateur ajoute +{{threads}} threads et +{{xp}} % d'XP.",
+		"reviewerBoost": "Être relecteur ajoute +{{threads}} threads et +{{xp}} % d'XP, comme un donateur mensuel.",
 		"earnXP": "Gagnez de l'XP avec des contributions approuvées ; votre niveau débloque automatiquement plus de threads.",
 		"editAvatar": "Modifier l'avatar",
 		"level": "Niveau",

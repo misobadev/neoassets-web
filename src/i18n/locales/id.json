@@ -861,6 +861,7 @@
 		"avatarUpdated": "Avatar diperbarui.",
 		"avatarUploading": "Mengunggah...",
 		"donorBoost": "Status donatur Anda menambah +{{threads}} thread dan +{{xp}}% XP.",
+		"reviewerBoost": "Menjadi reviewer menambah +{{threads}} thread dan +{{xp}}% XP, sama seperti pendukung bulanan.",
 		"earnXP": "Dapatkan XP dengan kontribusi yang disetujui; level Anda otomatis membuka lebih banyak thread.",
 		"editAvatar": "Edit avatar",
 		"level": "Level",

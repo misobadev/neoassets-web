@@ -856,6 +856,7 @@
 		"maxLevel": "Nivel máximo alcanzado.",
 		"earnXP": "Gana XP con contribuciones aprobadas; tu nivel desbloquea más hilos automáticamente.",
 		"donorBoost": "Tu estado de donador suma +{{threads}} hilos y +{{xp}}% de XP.",
+		"reviewerBoost": "Ser reviewer suma +{{threads}} hilos y +{{xp}}% de XP, igual que un Supporter mensual.",
 		"editAvatar": "Editar avatar",
 		"removeAvatar": "Quitar avatar",
 		"avatarUploading": "Subiendo...",

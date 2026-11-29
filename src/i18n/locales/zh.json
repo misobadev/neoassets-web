@@ -861,6 +861,7 @@
 		"avatarUpdated": "头像已更新。",
 		"avatarUploading": "上传中……",
 		"donorBoost": "你的捐赠者状态增加 +{{threads}} 个线程和 +{{xp}}% XP。",
+		"reviewerBoost": "审核员身份增加 +{{threads}} 个线程和 +{{xp}}% XP，与月度支持者相同。",
 		"earnXP": "通过已批准的贡献获得 XP；你的等级会自动解锁更多线程。",
 		"editAvatar": "编辑头像",
 		"level": "等级",

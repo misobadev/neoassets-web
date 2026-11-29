@@ -856,6 +856,7 @@
 		"maxLevel": "Maximum level reached.",
 		"earnXP": "Earn XP with approved contributions; your level unlocks more threads automatically.",
 		"donorBoost": "Your donor status adds +{{threads}} threads and +{{xp}}% XP.",
+		"reviewerBoost": "Being a reviewer adds +{{threads}} threads and +{{xp}}% XP, the same as a monthly supporter.",
 		"editAvatar": "Edit avatar",
 		"removeAvatar": "Remove avatar",
 		"avatarUploading": "Uploading...",

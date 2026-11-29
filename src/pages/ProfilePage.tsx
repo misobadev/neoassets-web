@@ -481,7 +481,7 @@ export default function ProfilePage() {
 						<p className="text-xs text-[var(--color-base-content)]/50">{t("profile.earnXP")}</p>
 						{rewards.donor_bonus_threads > 0 ? (
 							<p className="text-xs text-[var(--color-base-content)]/50">
-								{t("profile.donorBoost", {
+								{t(me?.role === "reviewer" ? "profile.reviewerBoost" : "profile.donorBoost", {
 									threads: rewards.donor_bonus_threads,
 									xp: rewards.xp_bonus_pct,
 								})}
